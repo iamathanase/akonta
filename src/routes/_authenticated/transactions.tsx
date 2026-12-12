@@ -1,0 +1,5 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { Download } from 'lucide-react';
+import { AppShell, download } from '@/components/akonta/app-shell';
+import { cedi, transactions, toCsv } from '@/data/demo';
+export const Route = createFileRoute('/_authenticated/transactions')({ head:()=>({meta:[{title:'Transactions | Akonta demo'}]}), component: ()=><AppShell title="Transactions"><p className="app-sub">Mobile money and bank payments flow in automatically and are sorted into categories.</p><button className="button button-outline" onClick={()=>download('akonta-transactions-sample.csv',toCsv(transactions),'text/csv')}><Download size={16}/>Download CSV</button><div className="table-scroll app-card"><table><thead><tr><th>Date</th><th>Description</th><th>Source</th><th>Category</th><th>Amount</th></tr></thead><tbody>{transactions.map(t=><tr key={t.date+t.desc}><td>{t.date}</td><th>{t.desc}</th><td>{t.source}</td><td>{t.category}</td><td className={t.amount<0?'loss':''}>{cedi(t.amount)}</td></tr>)}</tbody></table></div></AppShell> });

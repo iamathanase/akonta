@@ -1,0 +1,188 @@
+[
+  {
+    "number": 1,
+    "title": "HERO",
+    "lines": [
+      "- Eyebrow: \"Akonta Technologies Ltd · Accra, Ghana · Proposed venture launching January 2028\"",
+      "- H1: \"Your books, your taxes and your bank report, all from your phone.\"",
+      "- Subtext: \"Akonta is a cloud-based bookkeeping, invoicing and tax compliance app for micro, small and medium-sized businesses in Accra. It pulls in mobile money and bank transactions automatically, issues GRA E-VAT-compliant invoices, calculates VAT, PAYE and SSNIT, and turns the records into loan-ready financial statements.\"",
+      "- Buttons: \"See how it works\" (anchor) and \"View the investment case\" (/financials#appraisal).",
+      "- Stat strip, labelled \"Forecasts\": GHS 1.15m needed to start (2027) · 6,960 paying businesses by 2032 · GHS 14.34m revenue in 2032 · NPV GHS 782,914 at a 28.7% WACC.",
+      "- Small note: \"Akonta comes from the Twi word akontaabu: accounting, or simply counting.\""
+    ]
+  },
+  {
+    "number": 2,
+    "title": "THE PROBLEM (storytelling section)",
+    "lines": [
+      "Story: \"Picture a provisions seller at Makola Market. Her phone buzzes all day with mobile money alerts, and her records live in three places: a blue exercise book, a WhatsApp chat with her supplier, and her own memory. Ask her how much profit she made last month and she will probably guess.\"",
+      "Show the three record places as three small illustrated cards (exercise book, WhatsApp chat, memory).",
+      "\"The gap costs owners twice\":",
+      "  (1) They cannot clearly see whether they are making a profit, and they struggle to meet their obligations to the Ghana Revenue Authority (GRA) and the Social Security and National Insurance Trust (SSNIT).",
+      "  (2) Without proper financial statements they cannot prove they are creditworthy, so banks either say no or lend at high rates.",
+      "Big stat: \"2,644,358 businesses in Ghana (Ghana Statistical Service). Most are micro or small firms that keep few written records, and many now take most of their payments by mobile money.\""
+    ]
+  },
+  {
+    "number": 3,
+    "title": "WHY NOW (4 cards or a mini timeline)",
+    "lines": [
+      "- Tax is going digital: the VAT Act, 2025 (Act 1151) took effect on 1 January 2026, and GRA is phasing out paper VAT booklets.",
+      "- E-VAT is expanding: mandatory E-VAT is reported to be reaching Tier-2 medium enterprises from November 2026.",
+      "- Good records now pay: the 2026 Budget cut the effective VAT rate from 21.9% to 20%, made the NHIL and GETFund levies claimable as input tax, and abolished the COVID levy. The VAT registration threshold is GHS 750,000.",
+      "- Borrowing is getting cheaper: the Bank of Ghana held its policy rate at 14% in September 2026, the average lending rate fell to 15.9% (from 24.2% a year earlier), and inflation was 5.5% in October 2026.",
+      "Closing line: \"More small firms want loans; few have the records banks require.\""
+    ]
+  },
+  {
+    "number": 4,
+    "title": "HOW IT WORKS (6 numbered steps, each with an icon, next to a phone mockup)",
+    "lines": [
+      "1. She signs up. A sales associate visits her shop and installs the app. She links her mobile money wallet and bank account through a licensed payment company, so Akonta can read her transactions but can never move her money. She starts with a 14-day free trial.",
+      "2. Her records keep themselves. Every mobile money payment and bank transaction flows in automatically, and AI sorts each one into a category such as \"sales\", \"stock\" or \"rent\". When she pays cash, she snaps a photo of the receipt. She can also do all of this on WhatsApp, in English or Twi.",
+      "3. She sends proper invoices. When she sells to a company, she creates an invoice in the app. Akonta checks it against GRA's E-VAT system and sends it by WhatsApp or SMS.",
+      "4. Tax is worked out for her. Each month Akonta calculates any VAT, PAYE and SSNIT she owes and reminds her before every deadline.",
+      "5. She sees her profit. A monthly report shows what came in, what went out and what she made. No more guessing.",
+      "6. She gets a loan. With one tap, Akonta produces a \"loan-ready report\": an income statement, a statement of financial position and a cash flow summary with ratios such as gross margin, current ratio and debt-to-equity. It is built from verified transactions, not from memory.",
+      "Below the steps: \"Available as a web app, an Android and iOS app, and a WhatsApp assistant for owners who would rather chat than click.\"",
+      "Highlight the loan-ready report as the key differentiator: \"the bridge between a small business and a lender.\""
+    ]
+  },
+  {
+    "number": 5,
+    "title": "PRICING (3 plan cards; prices per month, excluding VAT, at 2028 launch prices)",
+    "lines": [
+      "- STARTER: GHS 99/month. For micro businesses. Imports mobile money and bank transactions, captures receipts from a photo, tracks sales and expenses, sends a monthly profit report.",
+      "- GROWTH: GHS 249/month. For small businesses. Everything in Starter, plus E-VAT-compliant invoices, VAT return workings, PAYE and SSNIT calculations for up to 10 staff, and 3 user logins.",
+      "- PRO: GHS 599/month, plus a one-off GHS 1,500 onboarding fee (covers moving old records across and training staff). For medium enterprises. Everything in Growth, plus payroll, reports across several branches, access for the firm's own accountant, and audit-ready financial statements.",
+      "Banner across all cards: \"Every plan includes the loan-ready report · 14-day free trial · Pay monthly by mobile money or card · Prices rise about 6% a year, slower than costs.\"",
+      "Do NOT include working sign-up or checkout buttons. Plan buttons should read \"Launching January 2028\"."
+    ]
+  },
+  {
+    "number": 6,
+    "title": "MARKET & COMPETITION",
+    "lines": [
+      "- Market: Ghana's growing software-as-a-service (SaaS) and fintech industry. We start with the formal and semi-formal MSMEs of Greater Accra: traders, pharmacies, restaurants, schools, logistics firms and professional practices. Kumasi and Takoradi follow after 2030.",
+      "- \"A small slice of a big market, on purpose\": the target of 6,960 paying firms by 2032 is about 0.3% of Ghana's 2.64 million businesses.",
+      "- Competition, in three groups:",
+      "  a) International software (QuickBooks Online, Xero, Zoho Books): powerful, but priced in US dollars, built for cards and banks rather than mobile money, and not designed around GRA's E-VAT system.",
+      "  b) Local products (Built Accounting, SikaBooks): these show there is real local demand. Make no other claims about them.",
+      "  c) Our biggest rival: the habit we want to replace, meaning the exercise book, the spreadsheet and the VAT booklet.",
+      "- Comparison table, Akonta vs International software, with exactly these rows: Priced in cedis / Mobile-money-first / Designed around GRA E-VAT / English & Twi on WhatsApp / Bank-ready loan report. Akonta ticks every row. For international software, show: priced in US dollars; built for cards and banks; not designed around GRA E-VAT; leave the last two rows as \"—\".",
+      "- Planned business contacts: trade associations such as the Ghana Union of Traders' Associations (GUTA) and the Association of Ghana Industries (AGI); licensed payment aggregators for mobile money; banks and microfinance institutions that want better information on small borrowers; independent accountants who recommend Akonta to clients. Show these as text only, with no logos."
+    ]
+  },
+  {
+    "number": 7,
+    "title": "BUSINESS MODEL (stat cards plus a short explanation; link \"See the unit economics\" to /financials#unit-economics)",
+    "lines": [
+      "- Customers pay monthly by mobile money or card, and Pro customers also pay an onboarding fee.",
+      "- Cost to serve one subscriber: about GHS 37–48 per month (cloud hosting, messaging, payment fees), against average revenue of about GHS 155–196 per subscriber per month.",
+      "- Contribution margin about 75%: \"three of every four cedis a customer pays go first towards fixed costs, then to profit.\" Gross margin stays at about 85%.",
+      "- High operating leverage: salaries, rent and the base marketing budget are fixed, so losses come early by design and profit climbs quickly after break-even. Average subscribers pass the break-even level in 2030.",
+      "- LTV/CAC of 10 to 15 times, against the 3x benchmark investors use for subscription businesses.",
+      "- Referral fees from lenders are a future opportunity and are NOT included in the forecasts."
+    ]
+  },
+  {
+    "number": 8,
+    "title": "TECHNOLOGY & SECURITY (icon grid)",
+    "lines": [
+      "Cloud platform: one shared platform serves every customer, each in their own secure space · All data encrypted and backed up daily · Web and mobile apps share one set of APIs · AI engine sorts transactions into categories and reads photographed receipts · Integrations with mobile money and bank accounts via licensed payment aggregators, and with GRA's E-VAT system for invoice validation · Two-step login · Role-based access · Independent security audit before launch.",
+      "Note: platform build in 2027 costs GHS 400,000, capitalised as an intangible asset."
+    ]
+  },
+  {
+    "number": 9,
+    "title": "ROADMAP (horizontal timeline; vertical on mobile)",
+    "lines": [
+      "- 2027 (Year 0), first half: build the first working version.",
+      "- 2027: three-month pilot with 50 Accra businesses.",
+      "- 2027, Q4: incorporation, hiring and the launch campaign.",
+      "- 1 January 2028: launch, from a serviced office in the Dzorwulu/Airport area, with a year's rent paid upfront.",
+      "- 2029: sales pass the GHS 750,000 VAT registration threshold, so Akonta registers for VAT. Cash reaches its lowest point (GHS 286,192), and it stays positive.",
+      "- 2030: EBITDA and after-tax cash flows turn positive. Goal: 1 million paperless invoices issued by customers. Target: ISO 27001 certification.",
+      "- After 2030: expand to Kumasi and Takoradi.",
+      "- 2031: tax losses fully used, and Akonta pays its first corporate income tax. The bank loan is fully repaid in 2032.",
+      "- 2032: 6,960 paying businesses, GHS 14.34m revenue, EBITDA GHS 6.66m (46.4% margin).",
+      "Day-to-day operations: support runs six days a week by phone and WhatsApp; software updates every two weeks; the tax engine is updated within the month whenever GRA or SSNIT changes a rule; a solar inverter keeps the support desk running through power cuts."
+    ]
+  },
+  {
+    "number": 10,
+    "title": "GO-TO-MARKET",
+    "lines": [
+      "- Field sales: our sales and onboarding team walks through business clusters such as Makola, Circle and Abossey Okai and sets businesses up on the spot.",
+      "- Partners: trade associations, banks and microfinance institutions introduce us to members and borrowers who need proper records. Accountants earn a reward for every client they refer.",
+      "- Online & radio: Facebook, TikTok and WhatsApp ads, backed by radio in English and Twi.",
+      "- Every new customer gets a 14-day free trial.",
+      "- Marketing budget: GHS 150,000 a year plus 10% of revenue (digital ads and referral rewards).",
+      "- Because 1.5% of customers are expected to cancel each month, the plan must win about 726 new customers in 2028, rising to 2,732 in 2032."
+    ]
+  },
+  {
+    "number": 11,
+    "title": "RISKS: risk register (cards or a table with coloured impact chips)",
+    "lines": [
+      "| Risk | Impact | How we manage it |",
+      "| Fewer SMEs sign up than we plan | High | Prove demand in the 2027 pilot; hire and spend in stages tied to subscriber milestones; free trials and partnerships with trade associations |",
+      "| Competition from local and international software | Medium | Stay focused on mobile money, E-VAT and bank-ready reports; price in cedis; fast support in English and Twi |",
+      "| GRA changes E-VAT rules or integration is delayed | Medium | A dedicated compliance lead; a tax engine built to be updated quickly; early talks with GRA |",
+      "| Data breach or cyber attack | High | Encryption, two-step login, an independent security audit, cyber insurance and Data Protection Commission registration |",
+      "| The cedi falls faster, raising US$ cloud costs | Low–Medium | The forecast already assumes the cedi falls 8% a year; yearly price reviews; alerts on cloud spending |",
+      "| We fail to raise the angel round | High | Approach several angel networks and incubators; fall back to a smaller launch team and later hiring |",
+      "| Key staff leave | Medium | Fair pay, a share option pool, and well-documented systems and code |",
+      "Link: \"See how the numbers react: sensitivity analysis\" → /financials#sensitivity."
+    ]
+  },
+  {
+    "number": 12,
+    "title": "COMPLIANCE & ESG",
+    "lines": [
+      "Regulatory checklist (shown as steps to complete, not as done):",
+      "- Incorporate with the Office of the Registrar of Companies as a private company limited by shares under the Companies Act, 2019 (Act 992): GHS 585, plus capital duty of 1% of stated capital (GHS 28,000).",
+      "- Tax Identification Number from GRA; SSNIT employer registration; Accra Metropolitan Assembly business operating permit.",
+      "- Register with the Data Protection Commission as a data controller (Data Protection Act, 2012, Act 843; fee for small businesses and start-ups GHS 156); follow Cyber Security Authority guidance (Cybersecurity Act, 2020, Act 1038).",
+      "- Register for VAT once sales exceed GHS 750,000 (forecast: 2029).",
+      "- Akonta never holds customers' money. Every payment passes through licensed payment service providers, so no Bank of Ghana payment licence is needed.",
+      "- Ongoing: annual returns (ORC fee GHS 175) and corporate tax returns within four months of year-end, monthly PAYE and SSNIT returns, quarterly tax instalments.",
+      "- IP: register \"Akonta\" and its logo as trademarks; source code protected by copyright (Copyright Act, 2005, Act 690); IP-assignment and confidentiality agreements for every founder, employee and contractor.",
+      "ESG (three columns):",
+      "- Environmental: \"Every Akonta invoice is one less sheet torn from a VAT booklet.\" Digital records replace paper ledgers and receipt books; a cloud provider with renewable-energy commitments; solar back-up in the office. Goal: 1 million paperless invoices by 2030.",
+      "- Social: financial inclusion is why Akonta exists. Good records help small business owners, many of them women traders, to borrow, plan their tax payments and grow. Free monthly record-keeping workshops with trade associations. Targets: at least 40% of customers and half of the management team are women.",
+      "- Governance: \"We want to be the kind of company we would lend to ourselves.\" An independent board adviser, an annual external audit, a published data protection policy, tax returns filed on time, and work towards ISO 27001 certification by 2030."
+    ]
+  },
+  {
+    "number": 13,
+    "title": "TEAM",
+    "lines": [
+      "Intro: \"We are six Ashesi University students, two women and four men. Each of us has taken a real finance role, so that every part of the plan has a clear owner.\"",
+      "Six cards with initials avatars (no photos):",
+      "- Jescaps Nyarko Antwi: Chief Executive Officer (CEO). Final-year Computer Science. Strategy, executive summary, final investment decision, presentation lead.",
+      "- Borauzima Hanzira Adelard: Chief Financial Officer (CFO). Final-year Computer Science. Owns the financial model; makes sure every figure agrees across the report.",
+      "- Soukouratou Karim Souleymane: Financial Controller. Final-year Computer Science. Start-up costs, capital allowances, income statement, statement of financial position.",
+      "- Moctar Issoufou Salifou: Treasurer / Head of Financing. Funding sources, cost of equity, cost of debt, WACC, loan schedule.",
+      "- Athanase Abayo: Investment Analyst. Final-year Computer Science. After-tax cash flows; discounted payback, NPV, IRR and profitability index.",
+      "- Naa Adai Torto: Risk, Compliance & ESG Officer. Third-year Management Information Systems. Risk register, sensitivity analysis, regulatory and ESG sections.",
+      "After launch: the company is a private company limited by shares. The board includes the founders, one investor representative and an independent adviser. Co-founders fill the leadership roles of CEO, Chief Technology Officer, Finance & Tax Compliance Lead, Product Designer and Marketing Manager. There is a 10% employee share option pool. The team grows from 11 staff in 2028 to 28 in 2032 (details on /financials#costs)."
+    ]
+  },
+  {
+    "number": 14,
+    "title": "THE DECISION (bold closing section on deep green)",
+    "lines": [
+      "Headline: \"Investment decision: we recommend that Akonta goes ahead.\"",
+      "Four KPI chips: NPV GHS 782,914 · IRR 38.9% vs WACC 28.7% · PI 1.68 · Discounted payback 4.50 years.",
+      "Summary: \"An initial investment of GHS 1,149,741, backed by GHS 3,800,000 of funding, builds a business forecast to serve 6,960 paying customers and earn GHS 14.34 million of revenue by 2032. All four techniques point the same way.\"",
+      "Our four conditions (numbered):",
+      "1. Run the 2027 pilot, and launch fully only if pilot businesses turn into paying customers at the planned rates.",
+      "2. Release new hires and marketing spend in stages, each tied to a subscriber milestone, and hold our prices rather than discount them.",
+      "3. Track contribution margin, cash burn and customer numbers against the plan every month.",
+      "4. Review the plan and the model every quarter.",
+      "Two lines to finish: \"The spreadsheet says yes. The pilot will tell us whether customers agree.\" and, larger, \"Next time someone asks that trader about her profit, she won't need to guess.\"",
+      "Button: \"Open the data room\" → /financials."
+    ]
+  }
+]

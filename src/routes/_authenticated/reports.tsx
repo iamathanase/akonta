@@ -1,0 +1,8 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { Download, Printer } from 'lucide-react';
+import { AppShell, download } from '@/components/akonta/app-shell';
+import { cedi, totals, transactions, toCsv, demoBusiness } from '@/data/demo';
+export const Route = createFileRoute('/_authenticated/reports')({ head:()=>({meta:[{title:'Reports | Akonta demo'}]}), component: Reports });
+function Reports(){const t=totals();const cats=[...new Set(transactions.map(x=>x.category))].map(c=>[c,transactions.filter(x=>x.category===c).reduce((a,x)=>a+x.amount,0)] as const);
+ const report=`LOAN-READY REPORT (SAMPLE)\n${demoBusiness.name}\nPeriod: March 2028\n\nIncome statement\n${cats.map(([c,v])=>`${c}: ${cedi(v)}`).join('\n')}\nProfit: ${cedi(t.profit)}\n\nGross margin and ratios are shown in the full app.\nSample data from the Akonta demo.`;
+ return <AppShell title="Loan-ready report"><p className="app-sub">One tap turns verified transactions into statements a lender can use.</p><div className="app-actions"><button className="button" onClick={()=>window.print()}><Printer size={16}/>Print / save as PDF</button><button className="button button-outline" onClick={()=>download('akonta-loan-ready-report-sample.txt',report,'text/plain')}><Download size={16}/>Download report</button><button className="button button-outline" onClick={()=>download('akonta-transactions-sample.csv',toCsv(transactions),'text/csv')}><Download size={16}/>Download CSV</button></div><div className="app-card report-sheet"><h2>Income statement · March 2028</h2>{cats.map(([c,v])=><div className="app-row" key={c}><span>{c}</span><b className={v<0?'loss':''}>{cedi(v)}</b></div>)}<div className="app-row total"><span>Profit</span><b>{cedi(t.profit)}</b></div></div></AppShell>;}

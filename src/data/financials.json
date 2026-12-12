@@ -1,0 +1,2306 @@
+[
+  {
+    "number": 1,
+    "title": "DASHBOARD (id=\"dashboard\"): 12 KPI tiles in two groups, plus a decision banner",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Investment appraisal: Net present value GHS 782,914 · Internal rate of return 38.9% · WACC (hurdle rate) 28.7% · Profitability index 1.68 · Discounted payback 4.50 years · Simple payback 3.58 years."
+      },
+      {
+        "type": "text",
+        "text": "Business & funding: Initial investment (Year 0) GHS 1,149,741 · Total funds raised GHS 3,800,000 · Paying subscribers, end of 2032: 6,960 · Revenue 2032 GHS 14,337,698 · EBITDA margin 2032 46.4% · Lowest year-end cash balance GHS 286,192."
+      },
+      {
+        "type": "text",
+        "text": "Decision banner (green): \"PROCEED with the venture. All four appraisal techniques say Accept.\""
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "START-UP & FUNDING (id=\"funding\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A) Start-up costs, Year 0 (2027): donut chart + table"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Category",
+            "GHS",
+            "%"
+          ],
+          [
+            "Property, plant & equipment (laptops, network and test devices, furniture, solar back-up)",
+            "361,000",
+            "31.4%"
+          ],
+          [
+            "Intangible asset – Akonta platform build",
+            "400,000",
+            "34.8%"
+          ],
+          [
+            "Registration & regulatory compliance",
+            "46,741",
+            "4.1%"
+          ],
+          [
+            "Pre-operating expenses (research, pilot, branding, recruitment, launch)",
+            "162,000",
+            "14.1%"
+          ],
+          [
+            "Working capital – office rent prepaid for 2028",
+            "180,000",
+            "15.7%"
+          ],
+          [
+            "Total initial investment",
+            "1,149,741",
+            "100%"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Expandable item detail (Item – Qty × Unit cost – Tax class – Total):"
+      },
+      {
+        "type": "text",
+        "text": "Laptops for launch team (11 staff at launch + 1 spare/test device) 12 × 18,000, Class 1, 216,000 · Network equipment, test phones & tablets (routers, firewall, Android/iOS test devices) 40,000, Class 1 · Office furniture & fittings 60,000, Class 3 · Solar inverter & battery back-up 45,000, Class 3 · Akonta platform build (web, mobile, AI engine, E-VAT & MoMo integrations, security audit; contract developers and API certification; capitalised as an intangible asset under IAS 38) 400,000, Class 5 · Company incorporation (ORC) 585 · Capital duty (1% of stated capital) 28,000 · Data Protection Commission registration 156 · Trademark registration & legal fees (constitution, shareholder agreement) 15,000 · AMA operating permit, GRA TIN/VAT registration, signage 3,000 · Market research & 3-month pilot with 50 SMEs 30,000 · Branding, website & launch content 30,000 · Recruitment 10,000 · Launch marketing campaign 80,000 · Pilot hosting & tooling 12,000 · Office rent paid 12 months ahead (prepayment) 180,000. Registration and pre-operating items are expensed in 2027."
+      },
+      {
+        "type": "text",
+        "text": "B) Sources & uses of funds: total GHS 3,800,000 (raised at the end of Year 0)"
+      },
+      {
+        "type": "text",
+        "text": "Sources: Founders' personal savings 180,000 (6 co-founders × GHS 30,000) · Family & friends equity 420,000 · Angel / seed investors 2,200,000 (for about 20% of the shares; we plan to approach the Ghana Angel Investor Network and diaspora angels through Ashesi and Accra incubators) · Bank term loan (SME facility) 1,000,000. Total equity (stated capital) GHS 2,800,000 = 73.68%; debt GHS 1,000,000 = 26.32%."
+      },
+      {
+        "type": "text",
+        "text": "Uses: Initial investment 1,149,741 · Operating reserve for 2028–2029 start-up losses and loan service 2,650,259."
+      },
+      {
+        "type": "text",
+        "text": "Callout: \"Our cash balance never falls below GHS 286,192 (its low point, at the end of 2029).\""
+      },
+      {
+        "type": "text",
+        "text": "C) Bank loan schedule: 5-year term loan at 20%; 1-year moratorium on principal, then 4 equal annual repayments; interest charged on the opening balance"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Opening balance",
+            "–",
+            "1,000,000",
+            "1,000,000",
+            "750,000",
+            "500,000",
+            "250,000"
+          ],
+          [
+            "Drawdown",
+            "1,000,000",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Principal repayment",
+            "–",
+            "–",
+            "250,000",
+            "250,000",
+            "250,000",
+            "250,000"
+          ],
+          [
+            "Closing balance",
+            "1,000,000",
+            "1,000,000",
+            "750,000",
+            "500,000",
+            "250,000",
+            "–"
+          ],
+          [
+            "Interest at 20%",
+            "–",
+            "200,000",
+            "200,000",
+            "150,000",
+            "100,000",
+            "50,000"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "D) Cost of capital: show these as three formula cards"
+      },
+      {
+        "type": "text",
+        "text": "- Cost of equity (CAPM): Ke = Rf + β × ERP = 12.0% + 1.55 × 13.94% = 33.56%. Rf = 12.0%, the 4-year Government of Ghana bond (Sept 2026). β = 1.55 (1.5468), bottom-up: Damodaran's unlevered beta of 1.22 for Software (System & Application), corrected for cash, relevered with the Hamada formula at our D/E of 0.357 → 1.22 × [1 + (1 − 25%) × 0.357]. ERP = 13.94% (mature market 4.23% + Ghana country risk premium 9.71%, Damodaran, January 2026)."
+      },
+      {
+        "type": "text",
+        "text": "- Cost of debt: 15.9% average bank lending rate (Bank of Ghana, August 2026) + 4.1-point start-up/SME premium = 20.0% before tax. After tax: 20.0% × (1 − 25%) = 15.0%."
+      },
+      {
+        "type": "text",
+        "text": "- WACC = 73.68% × 33.56% + 26.32% × 15.00% = 28.68%, shown as 28.7%."
+      },
+      {
+        "type": "text",
+        "text": "Note: \"High by global standards because it carries Ghana's country risk and the risk of a brand-new business. The cedi bond yield already contains some Ghana risk, so adding the country risk premium counts part of it twice. We keep it on purpose, because we would rather our hurdle rate be too high than too low.\""
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "CUSTOMERS & REVENUE (id=\"revenue\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A) Paying subscribers: stacked bar chart (year-end) + table"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Starter (year-end)",
+            "500",
+            "1,300",
+            "2,500",
+            "3,800",
+            "5,000"
+          ],
+          [
+            "Growth (year-end)",
+            "150",
+            "420",
+            "800",
+            "1,250",
+            "1,700"
+          ],
+          [
+            "Pro (year-end)",
+            "20",
+            "60",
+            "120",
+            "190",
+            "260"
+          ],
+          [
+            "Total (year-end)",
+            "670",
+            "1,780",
+            "3,420",
+            "5,240",
+            "6,960"
+          ],
+          [
+            "Average for the year (used for revenue)",
+            "335",
+            "1,225",
+            "2,600",
+            "4,330",
+            "6,100"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Note: average = (opening + closing) ÷ 2, assuming customers join evenly through the year."
+      },
+      {
+        "type": "text",
+        "text": "B) Churn and customer acquisition: bar chart of gross new customers needed vs customers lost"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Customers lost to churn",
+            "56",
+            "203",
+            "431",
+            "718",
+            "1,012"
+          ],
+          [
+            "Net change in subscribers",
+            "670",
+            "1,110",
+            "1,640",
+            "1,820",
+            "1,720"
+          ],
+          [
+            "Gross new customers needed",
+            "726",
+            "1,313",
+            "2,071",
+            "2,538",
+            "2,732"
+          ],
+          [
+            "New Pro customers (onboarding fee charged)",
+            "20",
+            "40",
+            "60",
+            "70",
+            "70"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Note: churn of 1.5% a month (about 16.6% a year). Targets are net of churn. To stay prudent, the onboarding fee is charged only on net new Pro customers, and replacements for lost Pro customers are assumed to join on a free-onboarding offer."
+      },
+      {
+        "type": "text",
+        "text": "C) Monthly prices (GHS, excluding VAT, rising 6% a year)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plan",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Starter",
+            "99.00",
+            "104.94",
+            "111.24",
+            "117.91",
+            "124.99"
+          ],
+          [
+            "Growth",
+            "249.00",
+            "263.94",
+            "279.78",
+            "296.56",
+            "314.36"
+          ],
+          [
+            "Pro",
+            "599.00",
+            "634.94",
+            "673.04",
+            "713.42",
+            "756.22"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "D) Revenue by plan: stacked area or bar chart + table"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Starter subscriptions",
+            "297,000",
+            "1,133,352",
+            "2,536,190",
+            "4,457,020",
+            "6,599,220"
+          ],
+          [
+            "Growth subscriptions",
+            "224,100",
+            "902,675",
+            "2,047,963",
+            "3,647,725",
+            "5,564,115"
+          ],
+          [
+            "Pro subscriptions",
+            "71,880",
+            "304,771",
+            "726,879",
+            "1,326,959",
+            "2,041,804"
+          ],
+          [
+            "Pro onboarding fees",
+            "30,000",
+            "63,600",
+            "101,124",
+            "125,057",
+            "132,560"
+          ],
+          [
+            "Total revenue",
+            "622,980",
+            "2,404,398",
+            "5,412,156",
+            "9,556,760",
+            "14,337,698"
+          ],
+          [
+            "Revenue growth",
+            "–",
+            "286.0%",
+            "125.1%",
+            "76.6%",
+            "50.0%"
+          ],
+          [
+            "Avg revenue per subscriber per month",
+            "154.97",
+            "163.56",
+            "173.47",
+            "183.93",
+            "195.87"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "E) Cash collections (expandable)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Opening trade receivables",
+            "–",
+            "25,602",
+            "98,811",
+            "222,417",
+            "392,744"
+          ],
+          [
+            "Add: revenue",
+            "622,980",
+            "2,404,398",
+            "5,412,156",
+            "9,556,760",
+            "14,337,698"
+          ],
+          [
+            "Less: closing trade receivables",
+            "25,602",
+            "98,811",
+            "222,417",
+            "392,744",
+            "589,220"
+          ],
+          [
+            "Cash collected from customers",
+            "597,378",
+            "2,331,189",
+            "5,288,550",
+            "9,386,434",
+            "14,141,221"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "COSTS (id=\"costs\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A) Cost of revenue (variable): cloud hosting at US$1.20 per subscriber per month, paid in dollars, so it rises as the cedi weakens; messaging at GHS 3 per subscriber per month; payment collection at 2% of revenue"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Cloud hosting, storage & data",
+            "60,800",
+            "240,114",
+            "550,399",
+            "989,957",
+            "1,506,198"
+          ],
+          [
+            "SMS / WhatsApp messaging",
+            "12,060",
+            "47,628",
+            "109,175",
+            "196,364",
+            "298,763"
+          ],
+          [
+            "Payment collection fees",
+            "12,460",
+            "48,088",
+            "108,243",
+            "191,135",
+            "286,754"
+          ],
+          [
+            "Total cost of revenue",
+            "85,319",
+            "335,830",
+            "767,818",
+            "1,377,456",
+            "2,091,715"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "B) Team & staff costs: stacked headcount chart + two tables"
+      },
+      {
+        "type": "text",
+        "text": "Monthly gross salary at 2028 levels (rising 10% a year): CEO 12,000 · CTO 15,000 · Software engineer 9,000 · Product designer 7,000 · Finance & tax compliance lead (chartered) 9,000 · Marketing manager 7,000 · Sales & onboarding associate 4,000 · Customer support officer 3,500."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Headcount",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "CEO",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "CTO",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Software engineers",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "Product designer",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Finance & tax compliance lead",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Marketing manager",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Sales & onboarding associates",
+            "3",
+            "5",
+            "8",
+            "10",
+            "12"
+          ],
+          [
+            "Customer support officers",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "Total headcount",
+            "11",
+            "15",
+            "20",
+            "24",
+            "28"
+          ],
+          [
+            "Annual staff cost, GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "CEO",
+            "144,000",
+            "158,400",
+            "174,240",
+            "191,664",
+            "210,830"
+          ],
+          [
+            "CTO",
+            "180,000",
+            "198,000",
+            "217,800",
+            "239,580",
+            "263,538"
+          ],
+          [
+            "Software engineers",
+            "216,000",
+            "356,400",
+            "522,720",
+            "718,740",
+            "948,737"
+          ],
+          [
+            "Product designer",
+            "84,000",
+            "92,400",
+            "101,640",
+            "111,804",
+            "122,984"
+          ],
+          [
+            "Finance & tax compliance lead",
+            "108,000",
+            "118,800",
+            "130,680",
+            "143,748",
+            "158,123"
+          ],
+          [
+            "Marketing manager",
+            "84,000",
+            "92,400",
+            "101,640",
+            "111,804",
+            "122,984"
+          ],
+          [
+            "Sales & onboarding associates",
+            "144,000",
+            "264,000",
+            "464,640",
+            "638,880",
+            "843,322"
+          ],
+          [
+            "Customer support officers",
+            "42,000",
+            "92,400",
+            "152,460",
+            "223,608",
+            "307,461"
+          ],
+          [
+            "Gross salaries",
+            "1,002,000",
+            "1,372,800",
+            "1,865,820",
+            "2,379,828",
+            "2,977,979"
+          ],
+          [
+            "Employer SSNIT (13%)",
+            "130,260",
+            "178,464",
+            "242,557",
+            "309,378",
+            "387,137"
+          ],
+          [
+            "Total staff costs",
+            "1,132,260",
+            "1,551,264",
+            "2,108,377",
+            "2,689,206",
+            "3,365,117"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "C) Other operating expenses (2028 prices, then +8% a year; marketing = GHS 150,000 fixed + 10% of revenue)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Office rent (Dzorwulu/Airport area, GHS 15,000/month, paid 12 months ahead)",
+            "180,000",
+            "194,400",
+            "209,952",
+            "226,748",
+            "244,888"
+          ],
+          [
+            "Utilities, internet & power back-up",
+            "72,000",
+            "77,760",
+            "83,981",
+            "90,699",
+            "97,955"
+          ],
+          [
+            "Software tools & licences",
+            "48,000",
+            "51,840",
+            "55,987",
+            "60,466",
+            "65,303"
+          ],
+          [
+            "Marketing (fixed + 10% of revenue)",
+            "212,298",
+            "402,440",
+            "716,176",
+            "1,144,633",
+            "1,637,843"
+          ],
+          [
+            "Insurance (cyber, professional indemnity, assets)",
+            "36,000",
+            "38,880",
+            "41,990",
+            "45,350",
+            "48,978"
+          ],
+          [
+            "Audit, legal & professional fees",
+            "60,000",
+            "64,800",
+            "69,984",
+            "75,583",
+            "81,629"
+          ],
+          [
+            "Regulatory renewals & permits",
+            "6,000",
+            "6,480",
+            "6,998",
+            "7,558",
+            "8,163"
+          ],
+          [
+            "Training & staff welfare",
+            "30,000",
+            "32,400",
+            "34,992",
+            "37,791",
+            "40,815"
+          ],
+          [
+            "Total other operating expenses",
+            "644,298",
+            "869,000",
+            "1,220,060",
+            "1,688,828",
+            "2,225,574"
+          ],
+          [
+            "Total operating expenses (staff + other)",
+            "1,776,558",
+            "2,420,264",
+            "3,328,437",
+            "4,378,034",
+            "5,590,691"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Pre-operating & registration expenses in 2027: 208,741."
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "ASSETS & TAX (id=\"assets\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A) Capital expenditure: one GHS 18,000 laptop (2028 prices, inflated) for each new hire"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "New hires needing a laptop",
+            "–",
+            "–",
+            "4",
+            "5",
+            "4",
+            "4"
+          ],
+          [
+            "Class 1 – computers & equipment",
+            "256,000",
+            "–",
+            "77,760",
+            "104,976",
+            "90,699",
+            "97,955"
+          ],
+          [
+            "Class 3 – furniture & back-up power",
+            "105,000",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Class 5 – software platform",
+            "400,000",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Total capital expenditure",
+            "761,000",
+            "–",
+            "77,760",
+            "104,976",
+            "90,699",
+            "97,955"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "B) Accounting depreciation (straight line: computers 4 years, furniture & equipment 5 years, software platform 5 years)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Depreciation – Class 1",
+            "64,000",
+            "83,440",
+            "109,684",
+            "132,359",
+            "92,848"
+          ],
+          [
+            "Depreciation – Class 3",
+            "21,000",
+            "21,000",
+            "21,000",
+            "21,000",
+            "21,000"
+          ],
+          [
+            "Amortisation – software platform",
+            "80,000",
+            "80,000",
+            "80,000",
+            "80,000",
+            "80,000"
+          ],
+          [
+            "Total depreciation & amortisation",
+            "165,000",
+            "184,440",
+            "210,684",
+            "233,359",
+            "193,848"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "C) Capital allowances: explainer card + table"
+      },
+      {
+        "type": "text",
+        "text": "\"Accounting depreciation isn't tax-deductible in Ghana, so we claim capital allowances instead (Income Tax Act, 2015, Act 896, Third Schedule). Allowance = A × B × C/365, where A = written-down value of the asset pool, B = the class rate and C = days in the basis period. There is no allowance in 2027 because the business is not yet operating.\""
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Class 1 pool (40% reducing balance)",
+            "102,400",
+            "92,544",
+            "97,517",
+            "94,790",
+            "96,056"
+          ],
+          [
+            "Class 3 pool (20% reducing balance)",
+            "21,000",
+            "16,800",
+            "13,440",
+            "10,752",
+            "8,602"
+          ],
+          [
+            "Class 5 intangible (straight line, 5 years)",
+            "80,000",
+            "80,000",
+            "80,000",
+            "80,000",
+            "80,000"
+          ],
+          [
+            "Total capital allowances",
+            "203,400",
+            "189,344",
+            "190,957",
+            "185,542",
+            "184,658"
+          ],
+          [
+            "Tax written-down value at year-end (2027: 761,000)",
+            "557,600",
+            "446,016",
+            "360,035",
+            "265,193",
+            "178,490"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "D) Working capital (receivables 15 days: Starter/Growth prepay monthly by MoMo, Pro on 30-day terms; payables 30 days; rent paid 12 months ahead)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Trade receivables",
+            "–",
+            "25,602",
+            "98,811",
+            "222,417",
+            "392,744",
+            "589,220"
+          ],
+          [
+            "Prepaid rent",
+            "180,000",
+            "194,400",
+            "209,952",
+            "226,748",
+            "244,888",
+            "264,479"
+          ],
+          [
+            "Less: trade payables",
+            "–",
+            "(45,174)",
+            "(83,049)",
+            "(146,131)",
+            "(233,387)",
+            "(334,718)"
+          ],
+          [
+            "Net working capital",
+            "180,000",
+            "174,828",
+            "225,714",
+            "303,035",
+            "404,245",
+            "518,982"
+          ],
+          [
+            "Investment in / (release of) working capital",
+            "180,000",
+            "(5,172)",
+            "50,886",
+            "77,321",
+            "101,210",
+            "114,737"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "FINANCIAL STATEMENTS (id=\"statements\"): three tabs (Income statement · Financial position · Cash flows) + charts",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Chart 1: Revenue vs EBITDA (grouped bars). Caption: \"EBITDA turns positive in 2030.\""
+      },
+      {
+        "type": "text",
+        "text": "Chart 2: Year-end cash balance (line), with the 2029 low point of GHS 286,192 annotated."
+      },
+      {
+        "type": "text",
+        "text": "A) Projected income statement, years ending 31 December"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Revenue",
+            "–",
+            "622,980",
+            "2,404,398",
+            "5,412,156",
+            "9,556,760",
+            "14,337,698"
+          ],
+          [
+            "Cost of revenue",
+            "–",
+            "(85,319)",
+            "(335,830)",
+            "(767,818)",
+            "(1,377,456)",
+            "(2,091,715)"
+          ],
+          [
+            "Gross profit",
+            "–",
+            "537,661",
+            "2,068,568",
+            "4,644,339",
+            "8,179,304",
+            "12,245,983"
+          ],
+          [
+            "Staff costs",
+            "–",
+            "(1,132,260)",
+            "(1,551,264)",
+            "(2,108,377)",
+            "(2,689,206)",
+            "(3,365,117)"
+          ],
+          [
+            "Other operating expenses",
+            "–",
+            "(644,298)",
+            "(869,000)",
+            "(1,220,060)",
+            "(1,688,828)",
+            "(2,225,574)"
+          ],
+          [
+            "Pre-operating & registration expenses",
+            "(208,741)",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "EBITDA",
+            "(208,741)",
+            "(1,238,897)",
+            "(351,695)",
+            "1,315,902",
+            "3,801,270",
+            "6,655,292"
+          ],
+          [
+            "Depreciation & amortisation",
+            "–",
+            "(165,000)",
+            "(184,440)",
+            "(210,684)",
+            "(233,359)",
+            "(193,848)"
+          ],
+          [
+            "Operating profit (EBIT)",
+            "(208,741)",
+            "(1,403,897)",
+            "(536,135)",
+            "1,105,218",
+            "3,567,911",
+            "6,461,445"
+          ],
+          [
+            "Finance cost (loan interest)",
+            "–",
+            "(200,000)",
+            "(200,000)",
+            "(150,000)",
+            "(100,000)",
+            "(50,000)"
+          ],
+          [
+            "Profit before tax",
+            "(208,741)",
+            "(1,603,897)",
+            "(736,135)",
+            "955,218",
+            "3,467,911",
+            "6,411,445"
+          ],
+          [
+            "Income tax expense",
+            "–",
+            "–",
+            "–",
+            "–",
+            "(474,649)",
+            "(1,605,159)"
+          ],
+          [
+            "Profit / (loss) after tax",
+            "(208,741)",
+            "(1,603,897)",
+            "(736,135)",
+            "955,218",
+            "2,993,262",
+            "4,806,286"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Expandable tax computation (25% rate; losses carried forward up to 3 years; tax paid in quarterly instalments in the same year):"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Adjusted profit / (loss)",
+            "(208,741)",
+            "(1,642,297)",
+            "(741,039)",
+            "974,945",
+            "3,515,728",
+            "6,420,635"
+          ],
+          [
+            "Tax losses brought forward",
+            "–",
+            "208,741",
+            "1,851,038",
+            "2,592,078",
+            "1,617,133",
+            "–"
+          ],
+          [
+            "Losses used",
+            "–",
+            "–",
+            "–",
+            "974,945",
+            "1,617,133",
+            "–"
+          ],
+          [
+            "Chargeable income",
+            "–",
+            "–",
+            "–",
+            "–",
+            "1,898,595",
+            "6,420,635"
+          ],
+          [
+            "Income tax at 25%",
+            "–",
+            "–",
+            "–",
+            "–",
+            "474,649",
+            "1,605,159"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "B) Projected statement of financial position, as at 31 December"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Property, plant & equipment",
+            "361,000",
+            "276,000",
+            "249,320",
+            "223,612",
+            "160,952",
+            "145,060"
+          ],
+          [
+            "Intangible asset (Akonta platform)",
+            "400,000",
+            "320,000",
+            "240,000",
+            "160,000",
+            "80,000",
+            "–"
+          ],
+          [
+            "Total non-current assets",
+            "761,000",
+            "596,000",
+            "489,320",
+            "383,612",
+            "240,952",
+            "145,060"
+          ],
+          [
+            "Trade receivables",
+            "–",
+            "25,602",
+            "98,811",
+            "222,417",
+            "392,744",
+            "589,220"
+          ],
+          [
+            "Prepaid rent",
+            "180,000",
+            "194,400",
+            "209,952",
+            "226,748",
+            "244,888",
+            "264,479"
+          ],
+          [
+            "Cash and cash equivalents",
+            "2,650,259",
+            "1,216,534",
+            "286,192",
+            "1,019,797",
+            "3,804,509",
+            "8,341,951"
+          ],
+          [
+            "Total current assets",
+            "2,830,259",
+            "1,436,536",
+            "594,955",
+            "1,468,963",
+            "4,442,140",
+            "9,195,650"
+          ],
+          [
+            "TOTAL ASSETS",
+            "3,591,259",
+            "2,032,536",
+            "1,084,275",
+            "1,852,575",
+            "4,683,093",
+            "9,340,710"
+          ],
+          [
+            "Stated capital",
+            "2,800,000",
+            "2,800,000",
+            "2,800,000",
+            "2,800,000",
+            "2,800,000",
+            "2,800,000"
+          ],
+          [
+            "Retained earnings / (accumulated losses)",
+            "(208,741)",
+            "(1,812,638)",
+            "(2,548,774)",
+            "(1,593,556)",
+            "1,399,706",
+            "6,205,992"
+          ],
+          [
+            "Total equity",
+            "2,591,259",
+            "987,362",
+            "251,226",
+            "1,206,444",
+            "4,199,706",
+            "9,005,992"
+          ],
+          [
+            "Bank loan – non-current",
+            "1,000,000",
+            "750,000",
+            "500,000",
+            "250,000",
+            "–",
+            "–"
+          ],
+          [
+            "Bank loan – current",
+            "–",
+            "250,000",
+            "250,000",
+            "250,000",
+            "250,000",
+            "–"
+          ],
+          [
+            "Trade payables",
+            "–",
+            "45,174",
+            "83,049",
+            "146,131",
+            "233,387",
+            "334,718"
+          ],
+          [
+            "Total liabilities",
+            "1,000,000",
+            "1,045,174",
+            "833,049",
+            "646,131",
+            "483,387",
+            "334,718"
+          ],
+          [
+            "TOTAL EQUITY AND LIABILITIES",
+            "3,591,259",
+            "2,032,536",
+            "1,084,275",
+            "1,852,575",
+            "4,683,093",
+            "9,340,710"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Badge: \"Balance check = 0 in every year\"."
+      },
+      {
+        "type": "text",
+        "text": "C) Projected statement of cash flows (indirect method)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Profit / (loss) after tax",
+            "(208,741)",
+            "(1,603,897)",
+            "(736,135)",
+            "955,218",
+            "2,993,262",
+            "4,806,286"
+          ],
+          [
+            "Add: depreciation & amortisation",
+            "–",
+            "165,000",
+            "184,440",
+            "210,684",
+            "233,359",
+            "193,848"
+          ],
+          [
+            "(Increase) in trade receivables",
+            "–",
+            "(25,602)",
+            "(73,209)",
+            "(123,607)",
+            "(170,326)",
+            "(196,477)"
+          ],
+          [
+            "(Increase) in prepaid rent",
+            "(180,000)",
+            "(14,400)",
+            "(15,552)",
+            "(16,796)",
+            "(18,140)",
+            "(19,591)"
+          ],
+          [
+            "Increase in trade payables",
+            "–",
+            "45,174",
+            "37,875",
+            "63,082",
+            "87,256",
+            "101,331"
+          ],
+          [
+            "Net cash from operating activities",
+            "(388,741)",
+            "(1,433,725)",
+            "(602,581)",
+            "1,088,581",
+            "3,125,411",
+            "4,885,397"
+          ],
+          [
+            "Purchase of PPE and intangible assets",
+            "(761,000)",
+            "–",
+            "(77,760)",
+            "(104,976)",
+            "(90,699)",
+            "(97,955)"
+          ],
+          [
+            "Proceeds from issue of shares",
+            "2,800,000",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Bank loan drawn / (repaid)",
+            "1,000,000",
+            "–",
+            "(250,000)",
+            "(250,000)",
+            "(250,000)",
+            "(250,000)"
+          ],
+          [
+            "Net cash from financing activities",
+            "3,800,000",
+            "–",
+            "(250,000)",
+            "(250,000)",
+            "(250,000)",
+            "(250,000)"
+          ],
+          [
+            "Net increase / (decrease) in cash",
+            "2,650,259",
+            "(1,433,725)",
+            "(930,341)",
+            "733,605",
+            "2,784,712",
+            "4,537,442"
+          ],
+          [
+            "Cash at end of year",
+            "2,650,259",
+            "1,216,534",
+            "286,192",
+            "1,019,797",
+            "3,804,509",
+            "8,341,951"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "INVESTMENT APPRAISAL (id=\"appraisal\"; the centrepiece, so make it visually strong)",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Intro: \"A cedi in 2032 is worth less than a cedi today. We discounted our after-tax incremental (project) cash flows at our WACC of 28.7%. Financing flows are excluded because the WACC already prices them, and tax is computed on operating profit as if Akonta had no debt. Cash flows are in nominal cedis, so we discount at a nominal WACC.\""
+      },
+      {
+        "type": "text",
+        "text": "Four large KPI cards, each with a green \"Accept\" badge and its decision rule:"
+      },
+      {
+        "type": "text",
+        "text": "- Net present value: GHS 782,914 (accept if NPV > 0)"
+      },
+      {
+        "type": "text",
+        "text": "- Internal rate of return: 38.9% (accept if IRR > WACC of 28.7%). About 10 percentage points of margin for error."
+      },
+      {
+        "type": "text",
+        "text": "- Profitability index: 1.68 (accept if PI > 1.00). \"Every cedi invested comes back as about GHS 1.68 in today's money.\""
+      },
+      {
+        "type": "text",
+        "text": "- Discounted payback period: 4.50 years (accept if 5 years or less, the angel investors' exit horizon). Simple payback: 3.58 years."
+      },
+      {
+        "type": "text",
+        "text": "A) After-tax incremental net cash flows (expandable)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "EBITDA",
+            "(208,741)",
+            "(1,238,897)",
+            "(351,695)",
+            "1,315,902",
+            "3,801,270",
+            "6,655,292"
+          ],
+          [
+            "Less: tax on operating profit",
+            "–",
+            "–",
+            "–",
+            "–",
+            "(637,149)",
+            "(1,617,659)"
+          ],
+          [
+            "After-tax operating cash flow",
+            "(208,741)",
+            "(1,238,897)",
+            "(351,695)",
+            "1,315,902",
+            "3,164,121",
+            "5,037,634"
+          ],
+          [
+            "Capital expenditure",
+            "(761,000)",
+            "–",
+            "(77,760)",
+            "(104,976)",
+            "(90,699)",
+            "(97,955)"
+          ],
+          [
+            "Investment in working capital",
+            "(180,000)",
+            "5,172",
+            "(50,886)",
+            "(77,321)",
+            "(101,210)",
+            "(114,737)"
+          ],
+          [
+            "Recovery of working capital",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "518,982"
+          ],
+          [
+            "Disposal value of assets (at tax written-down value)",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "178,490"
+          ],
+          [
+            "After-tax incremental net cash flow",
+            "(1,149,741)",
+            "(1,233,725)",
+            "(480,341)",
+            "1,133,605",
+            "2,972,212",
+            "5,522,414"
+          ],
+          [
+            "Cumulative net cash flow",
+            "(1,149,741)",
+            "(2,383,466)",
+            "(2,863,808)",
+            "(1,730,203)",
+            "1,242,009",
+            "6,764,423"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "B) Discounted cash flows: line chart \"Cumulative discounted cash flow at 28.7%\", crossing zero during 2032"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "GHS",
+            "2027",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Discount factor 1 ÷ (1.287)^t",
+            "1.0000",
+            "0.7771",
+            "0.6039",
+            "0.4693",
+            "0.3647",
+            "0.2835"
+          ],
+          [
+            "Present value",
+            "(1,149,741)",
+            "(958,774)",
+            "(290,098)",
+            "532,053",
+            "1,084,103",
+            "1,565,371"
+          ],
+          [
+            "Cumulative PV",
+            "(1,149,741)",
+            "(2,108,515)",
+            "(2,398,613)",
+            "(1,866,560)",
+            "(782,457)",
+            "782,914"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Workings: DPP = 4 + 782,457 ÷ 1,565,371 = 4.50 years · PI = 1,932,655 ÷ 1,149,741 = 1.68 · IRR from Excel =IRR() on the 2027–2032 cash flows = 38.94%. The cash flows change sign only once, so there is a single IRR."
+      },
+      {
+        "type": "text",
+        "text": "C) NPV profile: line chart, marking the WACC point and the IRR point"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Rate",
+            "15%",
+            "20%",
+            "28.7% (WACC)",
+            "30%",
+            "35%",
+            "38.9% (IRR)",
+            "45%"
+          ],
+          [
+            "NPV",
+            "2,604,598",
+            "1,797,298",
+            "782,914",
+            "660,993",
+            "259,983",
+            "0",
+            "(323,271)"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "D) Callout \"A cautious base case: value after 2032\" (Gordon growth model, not used in the decision)"
+      },
+      {
+        "type": "text",
+        "text": "Long-term growth after 2032: 3% a year, below 8% inflation, so a deliberately modest going-concern value · 2032 free cash flow before terminal items: GHS 4,824,942 · Terminal value at the end of 2032 = FCF × (1 + g) ÷ (WACC − g) = GHS 19,354,331 · PV of terminal value, less PV of the 2032 asset sale and working-capital recovery: GHS 5,288,434 · NPV including terminal value: about GHS 6.07 million (6,071,348)."
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "SENSITIVITY ANALYSIS (id=\"sensitivity\", interactive)",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Add a scenario selector (tabs or a dropdown). Choosing a scenario updates five KPI tiles (NPV, IRR, PI, discounted payback, lowest cash balance) and the Accept/Reject badge using ONLY these precomputed results. Do not recalculate anything. Under the tiles, a horizontal bar chart compares NPV across all scenarios, with a zero line."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Scenario",
+            "NPV (GHS)",
+            "IRR",
+            "PI",
+            "Discounted payback",
+            "Lowest cash balance (GHS)",
+            "Decision"
+          ],
+          [
+            "Base case",
+            "782,914",
+            "38.9%",
+            "1.68",
+            "4.50 yrs",
+            "286,192",
+            "Accept"
+          ],
+          [
+            "Subscribers 20% below plan",
+            "(631,129)",
+            "19.7%",
+            "0.45",
+            "Beyond 2032",
+            "(238,560)",
+            "Reject"
+          ],
+          [
+            "Subscribers 20% above plan",
+            "2,187,751",
+            "55.6%",
+            "2.90",
+            "3.89 yrs",
+            "736,601",
+            "Accept"
+          ],
+          [
+            "Prices 10% lower",
+            "(36,042)",
+            "28.2%",
+            "0.97",
+            "Beyond 2032",
+            "27,293",
+            "Reject"
+          ],
+          [
+            "Staff costs 20% higher",
+            "18,823",
+            "28.9%",
+            "1.02",
+            "4.99 yrs",
+            "(250,513)",
+            "Accept"
+          ],
+          [
+            "Cloud hosting costs 50% higher",
+            "308,356",
+            "32.8%",
+            "1.27",
+            "4.78 yrs",
+            "145,603",
+            "Accept"
+          ],
+          [
+            "WACC 5 points higher",
+            "357,597",
+            "38.9%",
+            "1.31",
+            "4.72 yrs",
+            "286,192",
+            "Accept"
+          ],
+          [
+            "Combined downside (subscribers −20%, prices −10%, WACC +5 points)",
+            "(1,472,989)",
+            "9.2%",
+            "(0.28)",
+            "Beyond 2032",
+            "(819,181)",
+            "Reject"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Key insights:"
+      },
+      {
+        "type": "text",
+        "text": "- Break-even subscriber level: Akonta still creates value at about 89% (88.9%) of its subscriber targets. At 80% the NPV turns negative."
+      },
+      {
+        "type": "text",
+        "text": "- A 10% price cut tips the NPV slightly below zero, so we will compete on service, not discounts."
+      },
+      {
+        "type": "text",
+        "text": "- With staff costs 20% higher, the NPV stays just positive, but cash would fall about GHS 251,000 short in 2029. We would cover that by delaying two engineering hires by a year or arranging a small bank overdraft in advance."
+      },
+      {
+        "type": "text",
+        "text": "- Churn matters less than feared: at double the churn (3% a month) we would need about 3,600 new customers in 2032 instead of 2,732, and the NPV would still be about GHS 348,000 (accept). Each customer would still be worth five to eight times what it costs to win."
+      },
+      {
+        "type": "text",
+        "text": "- In the combined downside, the cash cushion would run out in 2029. That is why hiring and marketing spend are tied to subscriber milestones."
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "UNIT ECONOMICS & RATIOS (id=\"unit-economics\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A) Per-subscriber economics (GHS per average subscriber per month)"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Revenue per subscriber",
+            "154.97",
+            "163.56",
+            "173.47",
+            "183.93",
+            "195.87"
+          ],
+          [
+            "Variable cost per subscriber",
+            "36.72",
+            "39.20",
+            "41.96",
+            "44.90",
+            "48.16"
+          ],
+          [
+            "Contribution per subscriber",
+            "118.25",
+            "124.36",
+            "131.51",
+            "139.02",
+            "147.71"
+          ],
+          [
+            "Contribution margin ratio",
+            "76.3%",
+            "76.0%",
+            "75.8%",
+            "75.6%",
+            "75.4%"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "B) Break-even (cost-volume-profit): chart \"Average subscribers vs break-even subscribers\". Actual average subscribers pass the break-even line in 2030."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Fixed costs incl. depreciation (GHS)",
+            "1,879,260",
+            "2,364,264",
+            "2,997,905",
+            "3,655,717",
+            "4,350,769"
+          ],
+          [
+            "Break-even average subscribers",
+            "1,324",
+            "1,584",
+            "1,900",
+            "2,191",
+            "2,455"
+          ],
+          [
+            "Actual average subscribers",
+            "335",
+            "1,225",
+            "2,600",
+            "4,330",
+            "6,100"
+          ],
+          [
+            "Break-even revenue (GHS)",
+            "2,462,838",
+            "3,109,536",
+            "3,954,337",
+            "4,836,463",
+            "5,769,403"
+          ],
+          [
+            "Margin of safety (% of revenue)",
+            "(295.3%)",
+            "(29.3%)",
+            "26.9%",
+            "49.4%",
+            "59.8%"
+          ],
+          [
+            "Degree of operating leverage",
+            "n/a",
+            "n/a",
+            "3.71",
+            "2.02",
+            "1.67"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "C) Customer acquisition cost vs lifetime value: bar chart of CAC vs LTV, with the LTV/CAC multiple labelled on each year"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "Acquisition spend (marketing + sales & onboarding staff incl. SSNIT), GHS",
+            "375,018",
+            "700,760",
+            "1,241,219",
+            "1,866,567",
+            "2,590,797"
+          ],
+          [
+            "Gross new customers",
+            "726",
+            "1,313",
+            "2,071",
+            "2,538",
+            "2,732"
+          ],
+          [
+            "CAC per new customer, GHS",
+            "517",
+            "534",
+            "599",
+            "735",
+            "948"
+          ],
+          [
+            "Expected customer lifetime (1 ÷ 1.5% monthly churn)",
+            "66.7 months",
+            "66.7",
+            "66.7",
+            "66.7",
+            "66.7"
+          ],
+          [
+            "LTV (monthly contribution × lifetime), GHS",
+            "7,883",
+            "8,291",
+            "8,767",
+            "9,268",
+            "9,847"
+          ],
+          [
+            "LTV ÷ CAC",
+            "15.3x",
+            "15.5x",
+            "14.6x",
+            "12.6x",
+            "10.4x"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Note: \"Above 3x is the usual benchmark for a healthy subscription business.\""
+      },
+      {
+        "type": "text",
+        "text": "D) Ratio analysis: grouped table, with a sparkline per row"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Ratio",
+            "2028",
+            "2029",
+            "2030",
+            "2031",
+            "2032"
+          ],
+          [
+            "PROFITABILITY"
+          ],
+          [
+            "Gross profit margin",
+            "86.3%",
+            "86.0%",
+            "85.8%",
+            "85.6%",
+            "85.4%"
+          ],
+          [
+            "EBITDA margin",
+            "(198.9%)",
+            "(14.6%)",
+            "24.3%",
+            "39.8%",
+            "46.4%"
+          ],
+          [
+            "Net profit margin",
+            "(257.5%)",
+            "(30.6%)",
+            "17.6%",
+            "31.3%",
+            "33.5%"
+          ],
+          [
+            "Return on assets (EBIT ÷ average total assets)",
+            "(49.9%)",
+            "(34.4%)",
+            "75.3%",
+            "109.2%",
+            "92.1%"
+          ],
+          [
+            "Return on equity (PAT ÷ average equity)",
+            "(89.6%)",
+            "(118.9%)",
+            "131.1%",
+            "110.7%",
+            "72.8%"
+          ],
+          [
+            "LIQUIDITY"
+          ],
+          [
+            "Current ratio",
+            "4.87x",
+            "1.79x",
+            "3.71x",
+            "9.19x",
+            "27.47x"
+          ],
+          [
+            "Quick ratio (excl. prepaid rent)",
+            "4.21x",
+            "1.16x",
+            "3.14x",
+            "8.68x",
+            "26.68x"
+          ],
+          [
+            "EFFICIENCY"
+          ],
+          [
+            "Total asset turnover",
+            "0.22x",
+            "1.54x",
+            "3.69x",
+            "2.92x",
+            "2.04x"
+          ],
+          [
+            "Receivables days",
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ],
+          [
+            "SOLVENCY"
+          ],
+          [
+            "Debt-to-equity",
+            "1.01x",
+            "2.99x",
+            "0.41x",
+            "0.06x",
+            "0.00x"
+          ],
+          [
+            "Interest cover (EBIT ÷ interest)",
+            "(7.02x)",
+            "(2.68x)",
+            "7.37x",
+            "35.68x",
+            "129.23x"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "KEY ASSUMPTIONS (id=\"assumptions\"): two-column table with a \"Basis / source\" column",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Forecast period: 2028–2032 (Year 0 = 2027) · Corporate income tax: 25% (Income Tax Act, 2015, Act 896) · Tax losses carried forward: 3 years (Act 896 s.17; 5 for priority sectors; 3 used to be conservative) · Capital allowances: Class 1 40% reducing balance, Class 3 20% reducing balance, Class 5 straight line over 5 years · Employer SSNIT: 13% of salary (National Pensions Act, 2008, Act 766; applied to gross pay, which is prudent) · General cost inflation: 8% a year (Bank of Ghana target 8% ± 2%; CPI was 5.5% in October 2026) · Salary growth: 10% a year (to keep scarce tech talent) · Price growth: 6% a year (to stay affordable for SMEs) · Exchange rate: GHS 11.67 per US$ (Bank of Ghana interbank rate, 5 November 2026), with the cedi falling 8% a year; average rate GHS 12.60 (2028), 13.61 (2029), 14.70 (2030), 15.88 (2031), 17.15 (2032) · Subscription prices (2028): GHS 99 / 249 / 599 a month, excluding VAT · Pro onboarding fee: GHS 1,500 · Paying subscribers: 670 (2028) rising to 6,960 (2032), about 0.3% of Ghana's 2.64 million businesses, net of churn · Monthly churn: 1.5% (about 16.6% a year) · Cloud hosting: US$1.20 per subscriber a month (multi-tenant SaaS, including backups and OCR/AI usage) · Messaging: GHS 3 per subscriber a month · Payment collection: 2% of revenue · Office rent: GHS 15,000 a month, paid 12 months ahead · Receivables 15 days / payables 30 days · Laptop per new hire: GHS 18,000 (2028 prices)."
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "INSIDE THE MODEL (id=\"model\")",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Intro: \"One Excel workbook, 17 sheets, one assumption sheet driving everything.\""
+      },
+      {
+        "type": "text",
+        "text": "Card grid of the sheets: Cover · Dashboard (headline results and charts) · Assumptions (all inputs, with sources) · StartUp (initial investment) · Financing (funding, WACC, loan schedule) · Revenue (subscribers, prices, revenue, cash collections) · Costs (cost of revenue, staff and operating costs) · Capex (capital expenditure, depreciation, capital allowances) · WorkingCapital (receivables, prepaid rent, payables) · IncomeStatement (income statement and tax) · FinancialPosition · CashFlow · ProjectCashFlows (after-tax incremental net cash flows) · Appraisal (discounted payback, NPV, IRR, PI) · Sensitivity (scenario analysis) · Ratios (ratio analysis and CVP) · Sources."
+      },
+      {
+        "type": "text",
+        "text": "Scenario levers (base case = 1.00 / 0%): subscriber volume multiplier · price multiplier · staff cost multiplier · cloud hosting cost multiplier · WACC adjustment (percentage points added to the WACC)."
+      },
+      {
+        "type": "text",
+        "text": "Colour key: blue on yellow = input/assumption; black = formula; green = link from another sheet."
+      },
+      {
+        "type": "text",
+        "text": "Integrity checks: \"The balance sheet balances in every year (check = 0); the lowest cash balance stays positive in the base case.\""
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "SOURCES (collapsible list, with links as given)",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "- Bank of Ghana, MPC press release, Sept 2026: policy rate 14%, average lending rate 15.9%, 91-day T-bill 5.4%, inflation target 8 ± 2%. https://www.bog.gov.gh/wp-content/uploads/2026/09/MPC-Press-Release-September-2026.pdf"
+      },
+      {
+        "type": "text",
+        "text": "- Ghana Statistical Service, CPI bulletin Oct 2026: inflation 5.5%. https://www.adomonline.com/wp-content/uploads/2026/11/October-2026-CPI-Bulletin.pdf"
+      },
+      {
+        "type": "text",
+        "text": "- Citi Newsroom, Sept 2026: 4-year Government of Ghana bond cleared at 12.00%. https://www.citinewsroom.com/2026/09/government-secures-gh%C2%A23-15bn-from-4-year-bond-bids/"
+      },
+      {
+        "type": "text",
+        "text": "- Citi Newsroom / GSS IBES, Mar 2026: 2,644,358 businesses in Ghana. https://www.citinewsroom.com/2026/03/2-6m-businesses-now-operating-in-ghana-nearly-30-in-open-spaces-gss/"
+      },
+      {
+        "type": "text",
+        "text": "- Damodaran, country risk premiums (Jan 2026): Ghana ERP 13.94%. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html"
+      },
+      {
+        "type": "text",
+        "text": "- Damodaran, betas by sector (Jan 2026): Software unlevered beta 1.22. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html"
+      },
+      {
+        "type": "text",
+        "text": "- Pulse Ghana, 5 Nov 2026: about GHS 11.67 per US$. https://www.pulse.com.gh/story/bog-exchange-rates-cedi-dollar-pound-euro-2026110509261529001"
+      },
+      {
+        "type": "text",
+        "text": "- Crowe Ghana, 2026 Budget highlights: effective VAT 21.9% → 20%; VAT threshold GHS 750,000; NHIL/GETFund deductible; COVID levy abolished. https://www.crowe.com/gh/news/key-highlights-of-ghanas-2026-budget-statement"
+      },
+      {
+        "type": "text",
+        "text": "- Fiscal Requirements, 2026: VAT Act 2025 (Act 1151) effective 1 Jan 2026; E-VAT expansion to Tier-2 medium enterprises reported from Nov 2026. https://www.fiscal-requirements.com/news/6142-ghana-clarifies-digital-vat-collection-rules-as-further-e-vat-expansion-is-reported-for-november-2026"
+      },
+      {
+        "type": "text",
+        "text": "- News Ghana: GRA plans gradual VAT booklet phase-out. https://www.newsghana.com.gh/gra-plans-gradual-vat-booklet-phase-out-under-digital-tax-system/"
+      },
+      {
+        "type": "text",
+        "text": "- Office of the Registrar of Companies, fees: GHS 585; capital duty 1%; annual returns GHS 175. https://orc.gov.gh/fees.php"
+      },
+      {
+        "type": "text",
+        "text": "- Data Protection Commission, FAQs: registration GHS 156. https://dataprotection.org.gh/help-faqs/"
+      },
+      {
+        "type": "text",
+        "text": "- TaxLawGH, GRA practice note on losses: 3 years (5 for priority sectors). https://www.taxlawgh.com/gra-practice-note-carry-over-losses"
+      },
+      {
+        "type": "text",
+        "text": "- Office Hub, Stanbic Heights listing: serviced offices about GHS 3,750 per desk per month. https://www.office-hub.com/gh/listings/5-person-private-office-stanbic-heights-n-liberation-link-accra-a0tQg000008x83RIAQ"
+      },
+      {
+        "type": "text",
+        "text": "- Smartqix, SikaBooks. https://smartqix.com/products/sikabooks"
+      },
+      {
+        "type": "text",
+        "text": "- Van Horne & Wachowicz, Fundamentals of Financial Management (13th ed.), Pearson, 2009."
+      },
+      {
+        "type": "text",
+        "text": "- BUSA 224 Lecture 1, Business & Tax Environments (course material)."
+      },
+      {
+        "type": "text",
+        "text": "- Republic of Ghana: Copyright Act 2005 (Act 690); National Pensions Act 2008 (Act 766); Data Protection Act 2012 (Act 843); Income Tax Act 2015 (Act 896); Companies Act 2019 (Act 992); Cybersecurity Act 2020 (Act 1038); VAT Act 2025 (Act 1151)."
+      }
+    ]
+  }
+]
