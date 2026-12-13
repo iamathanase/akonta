@@ -28,3 +28,13 @@ export const taxItems = [
 export const cedi = (n: number) => (n < 0 ? `(GHS ${Math.abs(n).toLocaleString('en-GH')})` : `GHS ${n.toLocaleString('en-GH')}`);
 export function totals() { const income = transactions.filter(t => t.amount > 0).reduce((a, t) => a + t.amount, 0); const expenses = -transactions.filter(t => t.amount < 0).reduce((a, t) => a + t.amount, 0); return { income, expenses, profit: income - expenses }; }
 export function toCsv(rows: Txn[]) { return ['Date,Description,Source,Category,Amount (GHS)', ...rows.map(r => [r.date, `"${r.desc}"`, r.source, r.category, r.amount].join(','))].join('\n'); }
+export const profile = { owner: 'Ama Mensah (sample)', since: '2019', employees: 1, phone: '+233 24 000 0000 (sample)', momo: 'MTN Mobile Money', bank: 'Sample Bank – current account', tin: 'P00XXXXXXX (sample)', ghanaCard: 'Verified (sample)' };
+export const readinessChecks = [
+  { label: 'Three months of records kept', done: true, note: 'Every sale and expense is logged.' },
+  { label: 'Mobile money and bank linked', done: true, note: 'Records match real statements.' },
+  { label: 'Business is profitable this month', done: true, note: 'Money in is more than money out.' },
+  { label: 'Invoices sent from Akonta', done: true, note: 'Customers can confirm sales.' },
+  { label: 'SSNIT and PAYE on schedule', done: true, note: 'Payments due in April are planned.' },
+  { label: 'Tax ID (TIN) added to profile', done: false, note: 'Add your TIN to finish your file.' },
+];
+export function readinessScore(checks = readinessChecks) { return checks.length ? Math.round((checks.filter(c => c.done).length / checks.length) * 100) : 0; }

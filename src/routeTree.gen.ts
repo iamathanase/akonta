@@ -15,6 +15,7 @@ import { Route as AuthRouteImport } from './routes/auth'
 import { Route as FinancialsRouteImport } from './routes/financials'
 import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedInvoicesRouteImport } from './routes/_authenticated/invoices'
+import { Route as AuthenticatedProfileRouteImport } from './routes/_authenticated/profile'
 import { Route as AuthenticatedReportsRouteImport } from './routes/_authenticated/reports'
 import { Route as AuthenticatedTaxRouteImport } from './routes/_authenticated/tax'
 import { Route as AuthenticatedTransactionsRouteImport } from './routes/_authenticated/transactions'
@@ -48,6 +49,11 @@ const AuthenticatedInvoicesRoute = AuthenticatedInvoicesRouteImport.update({
   path: '/invoices',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedProfileRoute = AuthenticatedProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedReportsRoute = AuthenticatedReportsRouteImport.update({
   id: '/reports',
   path: '/reports',
@@ -71,6 +77,7 @@ export interface FileRoutesByFullPath {
   '/financials': typeof FinancialsRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/invoices': typeof AuthenticatedInvoicesRoute
+  '/profile': typeof AuthenticatedProfileRoute
   '/reports': typeof AuthenticatedReportsRoute
   '/tax': typeof AuthenticatedTaxRoute
   '/transactions': typeof AuthenticatedTransactionsRoute
@@ -81,6 +88,7 @@ export interface FileRoutesByTo {
   '/financials': typeof FinancialsRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
   '/invoices': typeof AuthenticatedInvoicesRoute
+  '/profile': typeof AuthenticatedProfileRoute
   '/reports': typeof AuthenticatedReportsRoute
   '/tax': typeof AuthenticatedTaxRoute
   '/transactions': typeof AuthenticatedTransactionsRoute
@@ -93,6 +101,7 @@ export interface FileRoutesById {
   '/financials': typeof FinancialsRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
   '/_authenticated/invoices': typeof AuthenticatedInvoicesRoute
+  '/_authenticated/profile': typeof AuthenticatedProfileRoute
   '/_authenticated/reports': typeof AuthenticatedReportsRoute
   '/_authenticated/tax': typeof AuthenticatedTaxRoute
   '/_authenticated/transactions': typeof AuthenticatedTransactionsRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/financials'
     | '/dashboard'
     | '/invoices'
+    | '/profile'
     | '/reports'
     | '/tax'
     | '/transactions'
@@ -115,6 +125,7 @@ export interface FileRouteTypes {
     | '/financials'
     | '/dashboard'
     | '/invoices'
+    | '/profile'
     | '/reports'
     | '/tax'
     | '/transactions'
@@ -126,6 +137,7 @@ export interface FileRouteTypes {
     | '/financials'
     | '/_authenticated/dashboard'
     | '/_authenticated/invoices'
+    | '/_authenticated/profile'
     | '/_authenticated/reports'
     | '/_authenticated/tax'
     | '/_authenticated/transactions'
@@ -182,6 +194,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedInvoicesRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/profile': {
+      id: '/_authenticated/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof AuthenticatedProfileRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/reports': {
       id: '/_authenticated/reports'
       path: '/reports'
@@ -209,6 +228,7 @@ declare module '@tanstack/react-router' {
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
   AuthenticatedInvoicesRoute: typeof AuthenticatedInvoicesRoute
+  AuthenticatedProfileRoute: typeof AuthenticatedProfileRoute
   AuthenticatedReportsRoute: typeof AuthenticatedReportsRoute
   AuthenticatedTaxRoute: typeof AuthenticatedTaxRoute
   AuthenticatedTransactionsRoute: typeof AuthenticatedTransactionsRoute
@@ -217,6 +237,7 @@ interface AuthenticatedRouteRouteChildren {
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,
   AuthenticatedInvoicesRoute: AuthenticatedInvoicesRoute,
+  AuthenticatedProfileRoute: AuthenticatedProfileRoute,
   AuthenticatedReportsRoute: AuthenticatedReportsRoute,
   AuthenticatedTaxRoute: AuthenticatedTaxRoute,
   AuthenticatedTransactionsRoute: AuthenticatedTransactionsRoute,

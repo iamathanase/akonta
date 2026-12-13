@@ -184,8 +184,8 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;font-family:v
 @media(max-width:700px){.appraisal-explainer{display:block}.appraisal-explainer p{max-width:none;margin-top:10px}}
 
 /* Clearer reading hierarchy and reference-inspired portrait cards. */
-:root{--portrait-background:oklch(0.968 0.007 155);--portrait-ring:oklch(0.845 0.019 155);--card-shadow:0 5px 18px color-mix(in oklab,var(--primary) 5%,transparent)}
-.dark{--portrait-background:oklch(0.25 0.02 155);--portrait-ring:oklch(0.45 0.03 155)}
+:root{--portrait-background:oklch(0 0 0);--portrait-ring:oklch(0.845 0.019 155);--card-shadow:0 5px 18px color-mix(in oklab,var(--primary) 5%,transparent)}
+.dark{--portrait-background:oklch(0 0 0);--portrait-ring:oklch(0.45 0.03 155)}
 .hero-description{font-size:15px;line-height:1.85;max-width:490px}
 .hero-venture{font-size:11px}.eyebrow{font-size:11px}.button{font-size:13px}.nav-cta{font-size:11px}.desktop-nav{font-size:12px;gap:15px}
 .section-heading>p{font-size:15px;line-height:1.85}.record-card p,.editorial-card p,.gap-grid p,.step p,.copy-columns p,.timeline p,.risk-row p,.esg-card p,.team-note p,.data-paragraph,.text-facts p,.operations-note p{font-size:14px;line-height:1.85}
@@ -222,3 +222,28 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;font-family:v
 @media(max-width:800px){.app-shell{grid-template-columns:1fr;gap:16px;padding-top:24px}.app-side{position:static}.app-side nav{display:flex;overflow-x:auto}.app-side nav a{white-space:nowrap}.app-kpis,.app-grid{grid-template-columns:1fr}.app-title{font-size:28px}}
 @media print{.site-header,.site-footer,.app-side,.app-actions,.demo-banner{display:none!important}}
 .app-header-note{margin-left:auto;font-size:13px;color:var(--muted-foreground);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.app-footer{padding:18px 0}
+.readiness-card{margin-bottom:20px}
+.readiness-head{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.readiness-head p{margin:4px 0;font-weight:600}
+.readiness-head small{color:var(--muted-foreground)}
+.readiness-ring{width:96px;height:96px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--primary) var(--p),var(--muted) 0)}
+.readiness-ring strong{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--card);font-size:22px}
+.readiness-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.readiness-list li{display:flex;gap:10px;color:var(--muted-foreground)}
+.readiness-list li.done svg{color:var(--primary)}
+.readiness-list li span{display:flex;flex-direction:column;color:var(--foreground)}
+.readiness-list li small{color:var(--muted-foreground)}
+.app-tabbar{display:none}
+@media(max-width:800px){
+.app-side nav{display:none}.app-side{flex-direction:row;justify-content:space-between;align-items:center}
+.app-shell{padding-bottom:96px}.app-title{font-size:24px}.app-card,.app-kpis>div{padding:16px}
+.app-card{overflow-x:auto}.app-row{flex-wrap:wrap}
+.app-tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:1px solid var(--border);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px -12px color-mix(in oklab,var(--foreground) 30%,transparent)}
+.app-tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border-radius:10px;font-size:10.5px;color:var(--muted-foreground);min-width:0}
+.app-tabbar a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.app-tabbar a.active{color:var(--primary);font-weight:600;background:color-mix(in oklab,var(--primary) 8%,var(--background))}
+.app-header-note{display:none}
+}
+@media print{.app-tabbar{display:none!important}}
+.loan-doc-wrap{border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -18px rgb(0 0 0/.35)}
+@media print{.app-sub,.app-title,.app-footer{display:none!important}.loan-doc-wrap{border:0;box-shadow:none}.app-shell{padding:0!important}.loan-doc{padding:0}@page{margin:16mm}}
