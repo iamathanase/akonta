@@ -35,7 +35,7 @@ use the editor.
 - Centralize headline appraisal values and precomputed scenarios in src/data/model.ts to prevent divergence between pages.
 - Store scenario and statement selections in optional URL search fields to keep data room states shareable.
 - Use semantic green, gold, cream and loss tokens in src/styles.css, and use the asset pointer for the notebook illustration to keep media out of Git.
-- Team portraits use one uploaded CDN pointer as a clearly labelled shared temporary image until individual portraits are provided; never add unprovided social links or imply the shared image identifies each member.
+- Team entries carry their own CDN image pointer, portrait-specific framing and accurate alt text; label remaining temporary portraits or initial avatars accurately. Use only supplied LinkedIn URLs for external Connect links, opening safely in a new tab.
 - Team cards follow the supplied circular-portrait reference with centered sans-serif headings; retain Akonta semantic colors and keep descriptive reading text legible across both pages.
 - Home stays a concise overview with photos and the intro video; detailed figures belong on /financials so the home page is not overloaded.
 - The header and footer use the uploaded logo pointer (src/assets/akonta-logo.png.asset.json) via the shared Brand component, so branding stays consistent.
