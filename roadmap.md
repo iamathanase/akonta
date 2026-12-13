@@ -7,4 +7,4 @@
 - [x] Demo sign-in/sign-up with dashboard, transactions, invoices, tax and downloadable loan-ready report (shared sample shop).
 
 - [x] Verify matching black-background team portraits on desktop and phone.
-- [ ] Send the latest project changes to iamathanase/akonta on GitHub.
+- [x] Send the latest project changes to iamathanase/akonta on GitHub.
